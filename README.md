@@ -1,6 +1,9 @@
 <img src="custom_components/one2track/brand/icon.png" alt="One2Track" width="128" align="right">
 
 # One2Track GPS watch
+
+> **Fork of [renedis/one2track](https://github.com/renedis/one2track)** with fixes that are not in the original yet: the tracker keeps the last known position instead of jumping to 0, 0, logging in recovers after a portal error, plus the logo and graphs. These changes are offered upstream in [renedis/one2track#2](https://github.com/renedis/one2track/pull/2).
+
 Home Assistant integration for One2Track GPS watches and trackers. It reads the data from the [One2Track web portal](https://www.one2trackgps.com/auth/users/sign_in).
 
 ## Features
@@ -25,7 +28,7 @@ Home Assistant integration for One2Track GPS watches and trackers. It reads the 
 The best method is using HACS (https://hacs.xyz), called Marketplace in newer Home Assistant versions.
 1.  Make sure you have HACS installed
 2.  In HACS, click on the three dots in the upper right corner and click on **Custom repositories**
-3.  In the repository field, fill in the link to this repository (https://github.com/renedis/one2track) and for category, select **Integration**. Click on **Add**
+3.  In the repository field, fill in the link to this repository (https://github.com/Simanias/one2track) and for category, select **Integration**. Click on **Add**
 4.  Search for One2Track in HACS and install it
 5.  Restart Home Assistant
 6.  In Home Assistant go to **Settings → Devices & services → Add integration** and add One2Track
